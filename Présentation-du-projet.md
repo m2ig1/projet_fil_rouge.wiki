@@ -9,6 +9,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
        Introduction à la programmation objet, maîtriser les concepts de base du modèle relationnel et bonne pratique des
        applications Web avec Java et bonne pratique de Java." 
        publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données.">
+
   <!-- SQL -->
   <sql>
     <theorie>
