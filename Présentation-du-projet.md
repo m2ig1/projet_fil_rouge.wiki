@@ -9,6 +9,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
        Introduction à la programmation objet, maîtriser les concepts de base du modèle relationnel et bonne pratique des
        applications Web avec Java et bonne pratique de Java." 
        publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données.">
+  <!-- SQL -->
   <sql>
     <theorie>
       <point>Historique des **SGDB**(Système de Gestion des Bases de Données)</point>
@@ -35,6 +36,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
     </avance>
   </sql>
 
+  <!-- JDBC -->
   <jdbc>
     <theorie>
       <point>Architecture de JDBC (le DriverManager, les URL JDBC, les types de drivers)</point>
@@ -57,6 +59,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
     </pratique>
   </jdbc>
   
+  <!-- JPA - Hibernate Framework -->
   <jpa info="Tour d’horizon des solutions de persistance">
     <theorie>
       <point>Liens entre JDBC et JPA</point>
