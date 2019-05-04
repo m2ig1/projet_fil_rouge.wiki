@@ -5,13 +5,13 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
 ```XML
 <cours nom="SQL, Jdbc et JPA" 
        duree="47 heures"
-       niveauRequis="Avoir une connaissance pratique d’un langage orienté objet ou avoir suivi le cours OBJ-INT :
+       preRequis="Avoir une connaissance pratique d’un langage orienté objet ou avoir suivi le cours OBJ-INT :
        Introduction à la programmation objet, maîtriser les concepts de base du modèle relationnel et bonne pratique des
        applications Web avec Java et bonne pratique de Java." 
        publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données.">
   <sql>
     <theorie>
-      <point>Historique des **SGDBR**(Système de Gestion des Bases de Données Relationnelles)</point>
+      <point>Historique des **SGDB**(Système de Gestion des Bases de Données)</point>
       <point>Normes</point>
       <point>Définitions</point>
       <point>Types</point>
@@ -19,8 +19,21 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
       <point>Connexion à une BDD</point>
     </theorie>
     <pratique info="Mise en place d'une base de données basé sur le projet fil rouge <<Restaurants Lyonnais>>">
-      <point></point>
+      <point>Analyse fonctionnelle et conception de la base avec le MCD(Modèle conceptuel de données)</point>
+      <point>Création de la base de données "restaurant"</point>
+      <point>Création des tables</point>
+      <point>Insertion des données</point>
+      <point>Requêtes simples</point>
+      <point>Jointures</point>
     </pratique>
+    <avance info="Aller plus loin">
+      <point>Transactions</point>
+      <point>Procédures stockées - Fonctions stockées</point>
+      <point>Trigger</point>
+      <point>Index</point>
+      <point>Dump SQL (MySQL)</point>
+    </avance>
+  </sql>
 <Point>
 Tour d’horizon des solutions de persistance
 </Point>
@@ -67,6 +80,6 @@ Maîtriser les techniques et compromis permettant de garantir de bonnes performa
 
 
 
-  </theorie>
+  
 </cours>
 ```
