@@ -4,11 +4,11 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
 ### Plan de notre étude
 ```XML
 <cours nom="SQL, Jdbc et JPA" 
-       duree = "47 heures" 
+       duree="47 heures"
        niveauRequis="Avoir une connaissance pratique d’un langage orienté objet ou avoir suivi le cours OBJ-INT :
        Introduction à la programmation objet, maîtriser les concepts de base du modèle relationnel et bonne pratique des
        applications Web avec Java et bonne pratique de Java." 
-       publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données." >
+       publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données.">
   <objectif>
     <point>
       Rappeler les principaux concepts des **SGDBR**(Système de Gestion des Bases de Données Relationnelles) 
