@@ -1,8 +1,8 @@
-# Antoine NOUVENE
+### Antoine NOUVENE
 ...
 
-# Adrien ALLEMAND
+### Adrien ALLEMAND
 ...
 
-# Séverine MALIN
+### Séverine MALIN
 ...
