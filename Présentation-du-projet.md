@@ -9,11 +9,64 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
        Introduction à la programmation objet, maîtriser les concepts de base du modèle relationnel et bonne pratique des
        applications Web avec Java et bonne pratique de Java." 
        publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données.">
-  <objectif>
-    <point>
-      Rappeler les principaux concepts des **SGDBR**(Système de Gestion des Bases de Données Relationnelles) 
-      et d’algèbre relationnelle utilisés dans le langage SQL
-    </point>
-  </objectif>
+  <sql>
+    <theorie>
+      <point>Historique des **SGDBR**(Système de Gestion des Bases de Données Relationnelles)</point>
+      <point>Normes</point>
+      <point>Définitions</point>
+      <point>Types</point>
+      <point>Les mots clés</point>
+      <point>Connexion à une BDD</point>
+    </theorie>
+    <pratique info="Mise en place d'une base de données basé sur le projet fil rouge <<Restaurants Lyonnais>>">
+      <point></point>
+    </pratique>
+<Point>
+Tour d’horizon des solutions de persistance
+</Point>
+
+<Point>
+Architecture de JDBC (le DriverManager, les URL JDBC, les types de drivers)
+
+</Point>
+
+<Point>
+Les grandes interfaces utilisées (Connection,Statement, PreparedStatement, CallableStatement, ResultSet)
+</Point>
+
+<Point>
+Liens entre JDBC et JPA
+</Point>
+
+<Point>
+Connaître les concepts de la norme JPA
+</Point>
+
+<Point>
+Définir et utiliser un modèle persistant
+</Point>
+
+<Point>
+Connaître les problématiques liées à la persistance d'objets sur bases relationnelles
+</Point>
+
+
+<Point>
+Utiliser le langage de requêtes objet JPQL
+</Point>
+
+<Point>
+Maîtriser les techniques et compromis permettant de garantir de bonnes performances.
+</Point>
+
+
+
+
+
+
+
+
+
+  </theorie>
 </cours>
 ```
