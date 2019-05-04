@@ -3,7 +3,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
 
 ### Plan de notre étude
 ```XML
-<cours nom="SQL, Jdbc et JPA" 
+<cours nom="SQL, JDBC et JPA" 
        duree="47 heures"
        preRequis="Avoir une connaissance pratique d’un langage orienté objet ou avoir suivi le cours OBJ-INT :
        Introduction à la programmation objet, maîtriser les concepts de base du modèle relationnel et bonne pratique des
@@ -18,7 +18,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
       <point>Les mots clés</point>
       <point>Connexion à une BDD</point>
     </theorie>
-    <pratique info="Mise en place d'une base de données basé sur le projet fil rouge <<Restaurants Lyonnais>>">
+    <pratique info="Mise en place d'une base de données basé sur le projet fil rouge  - Restaurants Lyonnais">
       <point>Analyse fonctionnelle et conception de la base avec le MCD(Modèle conceptuel de données)</point>
       <point>Création de la base de données "restaurant"</point>
       <point>Création des tables</point>
@@ -34,52 +34,44 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
       <point>Dump SQL (MySQL)</point>
     </avance>
   </sql>
-<Point>
-Tour d’horizon des solutions de persistance
-</Point>
 
-<Point>
-Architecture de JDBC (le DriverManager, les URL JDBC, les types de drivers)
-
-</Point>
-
-<Point>
-Les grandes interfaces utilisées (Connection,Statement, PreparedStatement, CallableStatement, ResultSet)
-</Point>
-
-<Point>
-Liens entre JDBC et JPA
-</Point>
-
-<Point>
-Connaître les concepts de la norme JPA
-</Point>
-
-<Point>
-Définir et utiliser un modèle persistant
-</Point>
-
-<Point>
-Connaître les problématiques liées à la persistance d'objets sur bases relationnelles
-</Point>
-
-
-<Point>
-Utiliser le langage de requêtes objet JPQL
-</Point>
-
-<Point>
-Maîtriser les techniques et compromis permettant de garantir de bonnes performances.
-</Point>
-
-
-
-
-
-
-
-
-
+  <jdbc>
+    <theorie>
+      <point>Architecture de JDBC (le DriverManager, les URL JDBC, les types de drivers)</point>
+      <point>Histoire</point>
+      <point>Définitions</point>
+      <point>Pourquoi JDBC?</point>
+      <point>Architecture</point>
+      <point>Utilisations</point>
+    </theorie>
+    <pratique info="Application - Restaurants Lyonnais">
+      <point>Utilisation de JDBC dans l'application "Restaurant"</point>
+      <point>Connecteur MySQL</point>
+      <point>
+        Les grandes interfaces utilisées:
+        - Connection, 
+        - Statement, PreparedStatement, 
+        - ResultSet, ResultSetMetaData,
+        - CallableStatement
+      </point>
+    </pratique>
+  </jdbc>
   
+  <jpa info="Tour d’horizon des solutions de persistance">
+    <theorie>
+      <point>Liens entre JDBC et JPA</point>
+      <point>Connaître les concepts de la norme JPA</point>
+      <point>Présentation de Hibernate</point>
+      <point>Définir et utiliser un modèle persistant</point>
+      <point>Connaître les problématiques liées à la persistance d'objets sur bases relationnelles</point>
+      <point>Utiliser le langage de requêtes objet JPQL</point>
+      <point>Maîtriser les techniques et compromis permettant de garantir de bonnes performances.</point>
+    </theorie>
+    <pratique info="Application - Restaurants Lyonnais">
+      <point>Configuration d'Eclipse pour utiliser Hibernate</point>
+      <point>Annotations de classes métier vers la BDD</point>
+      <point>Ecriture de la couche DAO avec Hibernate</point>
+    </pratique>
+  </jpa>
 </cours>
 ```
