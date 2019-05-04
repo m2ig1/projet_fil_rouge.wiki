@@ -10,6 +10,12 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
        applications Web avec Java et bonne pratique de Java." 
        publicConcerne="Développeurs, architectes, chefs de projets techniques, informaticiens et gestionnaires de données.">
 
+  <!-- Présentation de l'application web - Restaurants Lyonnais -->
+  <restaurant info="Présentation de l'application web - Restaurants Lyonnais">
+    <point>Cahier des charges</point>
+    <point>Analyse des besoins et conception de la base avec le MCD(Modèle conceptuel de données)</point>
+  </restaurant>
+    
   <!-- SQL -->
   <sql>
     <theorie>
@@ -21,7 +27,6 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
       <point>Connexion à une BDD</point>
     </theorie>
     <pratique info="Mise en place d'une base de données basé sur le projet fil rouge  - Restaurants Lyonnais">
-      <point>Analyse fonctionnelle et conception de la base avec le MCD(Modèle conceptuel de données)</point>
       <point>Création de la base de données "restaurant"</point>
       <point>Création des tables</point>
       <point>Insertion des données</point>
