@@ -24,6 +24,16 @@ HTML lui permettant de préciser:
 En cliquant sur Ajouter, la date et l'heure à laquelle le restaurant a été ajouté seront stockées dans
 la base de données MySQL.
 
+En cliquant sur "Ajouter un élément", l'utilisateur sera redirigé vers un formulaire HTML lui permettant de préciser:
+- Un nom, exemple: "Salade Gailleton"
+- une catégorie, exemple: "Salade"
+- Une description, exemple: "lardons, croutons à l'ail, oeuf poché"
+- Un prix, exemple: 9,50 euros
+
+Liste exhaustive des catégories: salades, entrées, viandes, poissons, fromages, desserts.
+Pour chaque restaurant, un lien "Modifier" autorisera l'utilisateur à mettre à jour les informations
+concernant le restaurant choisi.
+
 ***
 
 ### Modèle Conceptuel de Données (MCD)
