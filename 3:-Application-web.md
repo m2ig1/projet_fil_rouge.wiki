@@ -37,4 +37,4 @@ concernant le restaurant choisi.
 ***
 
 ### Modèle Conceptuel de Données (MCD)
-![Gestion des restaurants Lyonnais](https://www.anouvene.com/wp-content/uploads/2019/05/mcd.png)
+![Gestion des restaurants Lyonnais](https://www.anouvene.com/wp-content/uploads/2019/05/mcd-750x420.png)
