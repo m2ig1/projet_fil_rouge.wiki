@@ -37,4 +37,4 @@ concernant le restaurant choisi.
 ***
 
 ### Modèle Conceptuel de Données (MCD)
-![Restaurant](https://www.anouvene.com/wp-content/uploads/2019/05/mcd.png)
+![MCD Restaurant](https://www.anouvene.com/wp-content/uploads/2019/05/mcd.png)
