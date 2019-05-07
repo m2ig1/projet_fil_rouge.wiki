@@ -1,4 +1,4 @@
-### Cahier des charges de l'application web - Restaurants Lyonnais
+### Application web - Restaurants Lyonnais
 
 **Description du projet:**
 Vous devez concevoir une application Web permettant de gérer des restaurants situés à Lyon.
