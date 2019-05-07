@@ -13,8 +13,9 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
   <!-- Présentation de l'application web - Restaurants Lyonnais -->
   <restaurant info="Présentation de l'application web - Restaurants Lyonnais">
     <point>Cahier des charges</point>
-    <point>Analyse des besoins et conception de la base avec le MCD(Modèle conceptuel de données)</point>
-    <point>Création du diagramme de classes avec UML</point>
+    <point>Cas d'utilisation</point>
+    <point>MCD(Modèle conceptuel de données) avec JMerise</point>
+    <point>DC(Diagramme de classes avec ArgoUML)</point>
   </restaurant>
     
   <!-- SQL -->
