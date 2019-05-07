@@ -1,6 +1,6 @@
- ###  * [Home]
-  * A [Présentation de l'équipe](./A%3A-Présentation-de-l'équipe)
-  * B [Présentation du projet](./B%3A-Présentation-du-projet)
+ ### Présentation du projet
+  * [Cahier des charges](./%3A-Cahier-des-charges)
+  * [Diagramme de cas ...](./%3A-Diagramme-de-cas-utilisation)
   * B1[Cahier des charges](./B1%3A-Cahier-des-charges)
   * C [Conclusion](./C%3A-Conclusion)
 
