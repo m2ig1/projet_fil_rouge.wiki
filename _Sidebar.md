@@ -5,7 +5,8 @@
 * [Diagramme de classe](./%3A-diagramme-de-classe)
 ***
 
-### SQL - Théorie
+## SQL 
+----- ### Théorie -----
 * [Historique des SGDB](./%3A-historique-des-sgbd)
 * [Normes](./%3A-normes)
 * [Définitions](./%3A-definitions)
