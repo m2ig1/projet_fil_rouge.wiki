@@ -1,19 +1,20 @@
 ### Présentation du projet
-***
 * [Cahier des charges](./%3A-cahier-des-charges)
 * [Diagramme de cas ...](./%3A-diagramme-de-cas-utilisation)
 * [Modèle conceptuel des données](./%3A-modele-conceptuel-des-donnees)
 * [Diagramme de classe](./%3A-diagramme-de-classe)
+***
 
 ### SQL - Théorie
-***
 * [Historique des SGDB](./%3A-historique-des-sgbd)
 * [Normes](./%3A-normes)
 * [Définitions](./%3A-definitions)
 * [Types](./%3A-types)
 * [Les mots clés](./%3A-les-mots-cles)
 * [Connexion à une BDD](./%3A-connexion-a-une-bdd)
+***
 
+### SQL - Pratique
 
 
 
