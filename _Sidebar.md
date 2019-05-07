@@ -6,7 +6,7 @@
 
 ### SQL
 **Théorie**
-* [Historique des **SGDB**(Système de Gestion des Bases de Données)]
+* [Historique des SGDB](./%3A-historique-des-sgbd)
 * [Normes](./%3A-normes)
 * [Définitions](./%3A-definitions)
 * [Types](./%3A-types)
