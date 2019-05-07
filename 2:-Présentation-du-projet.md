@@ -13,7 +13,7 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
   <!-- Présentation de l'application web - Restaurants Lyonnais -->
   <restaurant info="Présentation de l'application web - Restaurants Lyonnais">
     <point>Cahier des charges</point>
-    <point>Cas d'utilisation</point>
+    <point>DCU(Diagramme de Cas d'Utilisation</point>
     <point>MCD(Modèle conceptuel de données) avec JMerise</point>
     <point>DC(Diagramme de classes avec ArgoUML)</point>
   </restaurant>
