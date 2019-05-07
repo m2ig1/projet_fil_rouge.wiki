@@ -1,5 +1,5 @@
 ### Objectif
-Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au sein de M2i Formation, notre équipe est chargée de concevoir un projet fil rouge. L'objectif principal est de mettre en pratique nos connaissances acquises sur "**SQL**, **JDBC**, **JPA**" et axée sur la méthodologie **Agile/Scrum**. Pour y parvenir, nous avons choisi de réaliser ensemble une application web de gestion des restaurants Lyonnais. Nous allons expliquer en détails les différentes technologies que nous avons utilisées.
+Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au sein de M2i Formation, notre équipe est chargée de concevoir une application web. A travers ce projet, l'objectif principal est de mettre en pratique nos connaissances acquises sur JAVA EE et les différentes technologies du web et de travailler en équipe Agile/SCRUM. De plus, il nous a été demandé de présenter un exposé sur "**SQL**, **JDBC**, **JPA**", technologies que nous avons utilisées dans notre application web de gestion des restaurants Lyonnais. Nous allons expliquer en détails les différentes technologies en suivant le plan ci-dessous.
 
 ### Plan de notre étude
 ```XML
