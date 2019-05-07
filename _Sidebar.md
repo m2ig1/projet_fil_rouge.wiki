@@ -1,5 +1,5 @@
 ## Présentation du projet
-* [Contexte du projet](./%3A-contexte-du-projet)
+* [Contexte](./%3A-contexte-du-projet)
 * [Cahier des charges](./%3A-cahier-des-charges)
 * [Diagramme de cas ...](./%3A-diagramme-de-cas-utilisation)
 * [Modèle conceptuel des données](./%3A-modele-conceptuel-des-donnees)
