@@ -22,7 +22,7 @@
 
 ## JDBC 
 ----- **Théorie**:
-* [Architecture de JDBC](./%3A-architecture-de-de-jdbc)
+* [Architecture de JDBC](./%3A-architecture-de-jdbc)
 * [Histoire](./%3A-histoire)
 * [Définitions](./%3A-definitions)
 * [Pourquoi JDBC](./%3A-pourquoi-jdbc)
