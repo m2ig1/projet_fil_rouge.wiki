@@ -5,7 +5,7 @@
 * [Diagramme de classe](./%3A-diagramme-de-classe)
 
 ## SQL 
-### ----- Théorie -----
+----- Théorie:
 * [Historique des SGDB](./%3A-historique-des-sgbd)
 * [Normes](./%3A-normes)
 * [Définitions](./%3A-definitions)
@@ -13,14 +13,14 @@
 * [Les mots clés](./%3A-les-mots-cles)
 * [Connexion à une BDD](./%3A-connexion-a-une-bdd)
 
-### ----- Pratique -----
+----- Pratique:
 * En cours ...
 
-### ----- Aller plus loin ----- 
+----- Aller plus loin:
 * En cours ...
 
 ## JDBC 
-### ----- Théorie -----
+----- Théorie:
 * [Architecture de JDBC](./%3A-architecture-de-de-jdbc)
 * [Histoire](./%3A-histoire)
 * [Définitions](./%3A-definitions)
@@ -28,5 +28,5 @@
 * [Architecture](./%3A-architecture)
 * [Utilisations](./%3A-utilisations)
 
-### ----- Pratique -----
+----- Pratique:
 * En cours ...
