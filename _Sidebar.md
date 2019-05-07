@@ -1,4 +1,4 @@
-  * [Home](./Home)
+ ###  * [Home]
   * A [Présentation de l'équipe](./A%3A-Présentation-de-l'équipe)
   * B [Présentation du projet](./B%3A-Présentation-du-projet)
   * B1[Cahier des charges](./B1%3A-Cahier-des-charges)
