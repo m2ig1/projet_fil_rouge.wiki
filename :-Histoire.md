@@ -1,4 +1,5 @@
 Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
+
 JDBC 1.1 : février 1997 (partie du JDK 1.1)
 
 JDBC 4.0 (Java SE 6) : décembre 2006
