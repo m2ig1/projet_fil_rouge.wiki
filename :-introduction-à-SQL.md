@@ -15,6 +15,8 @@ SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide 
 Exemple de requêtes simples :
 
 * Création d'une base de données
+```sql`
+```
 * Création d'une table 
 * Récupération complète d'un enregistrement 
 * Récupération d'un enregistrement mais affichage seulement d'une colonne
