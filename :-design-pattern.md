@@ -1,7 +1,7 @@
 Un design pattern (patron de conception) est un arrangement caractéristique de modules, reconnu comme bonne pratique en réponse à un problème de conception d'un logiciel. Il décrit une solution standard, utilisable dans la conception de différents logiciels. C'est la meilleure solution connue à un problème de conception récurrent.
 
 Il existe une multitude de design pattern, le plus simple à mettre en œuvre est le pattern Singleton.
-Le Singleton de connexion interdit les connexions multiple à la base de données, car cela ne sert à rien et consomme des ressources inutilement 
+Le Singleton de connexion interdit les connexions multiple à la base de données (BDD), car cela ne sert à rien et consomme des ressources inutilement 
 ```java
 public class Connexion {
 	
@@ -32,7 +32,7 @@ public class Connexion {
 }
 ```
 
-Un second design pattern utile dans la gestion de base de données est le Data Access Object (DAO)
+Un second design pattern utile dans la gestion de BDD est le Data Access Object (DAO). Il permet d’effectuer plusieurs opérations (créer, lire, modifier et supprimer) sur le contenue d'une BDD.
 
 ```JAVA
 public class DAO_Ville implements IDAO<Ville> 
