@@ -32,7 +32,7 @@ public class Connexion {
 }
 ```
 
-un second design pattern utile dans la gestion de base de données est le Data Access Object (DAO)
+Un second design pattern utile dans la gestion de base de données est le Data Access Object (DAO)
 
 ```JAVA
 public class DAO_Ville implements IDAO<Ville> 
