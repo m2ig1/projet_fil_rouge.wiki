@@ -16,6 +16,7 @@ Exemple de requêtes simples :
 
 * Création d'une base de données
 ```sql
+CREATE DATABASE restaurant;
 ```
 * Création d'une table 
 * Récupération complète d'un enregistrement 
