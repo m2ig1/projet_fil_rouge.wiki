@@ -12,7 +12,18 @@ Exemple de tables de données
 ### Les requêtes
 SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide de requêtes de sélectionner, insérer, modifier ou supprimer des données dans une table. C'est donc grâce à ces requêtes, répondant à une syntaxe précise, que l'on manipule ces tables. ces requêtes vont interroger le serveur de la base de données.
 
-Exemple de requêtes :
+Exemple de requêtes simples :
+
+* Création d'une base de données
+* Création d'une table 
+* Récupération complète d'un enregistrement 
+* Récupération d'un enregistrement mais affichage seulement d'une colonne
+* Mise à jour d'un enregistrement 
+* Suppression d'un enregistrement 
+
+Exemple de requêtes plus complexes :
+* Les conditions avec les opérateurs or et and 
+* la jointure
 
 ### Quelles sont les types de données SQL ?
 
