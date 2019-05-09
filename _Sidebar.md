@@ -7,7 +7,7 @@
 
 ## SQL 
 ----- **Théorie**:
-* [Introduction SQL](./%3A-historique-des-sgbd)
+* [Introduction SQL](./%3A-introduction-sql)
 * [Système de Gestion de Base de Données](./%3A-normes)
 * [Utilisation MySQL](./%3A-definitions)
 
