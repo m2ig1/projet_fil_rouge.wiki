@@ -21,7 +21,6 @@
 ## JDBC 
 ----- **Théorie**:
 * [Introduction à JDBC](./%3A-introduction-a-jdbc)
-* [Histoire](./%3A-histoire)
 * [Design pattern](./%3A-design-pattern)
 * [Pourquoi JDBC](./%3A-pourquoi-jdbc)
 * [Architecture](./%3A-architecture)
