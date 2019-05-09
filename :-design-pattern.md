@@ -1,19 +1,15 @@
 Un design pattern (patron de conception) est un arrangement caractéristique de modules, reconnu comme bonne pratique en réponse à un problème de conception d'un logiciel. Il décrit une solution standard, utilisable dans la conception de différents logiciels. C'est la meilleure solution connue à un problème de conception récurrent.
 
-Il existe une 
-
-
+Il existe une multitude de design pattern, le plus simple à mettre en œuvre est le pattern Singleton.
+Le Singleton de connexion interdit les connexions multiple à la base de données, car cela ne sert à rien et consomme des ressources inutilement 
 ```java
 public class Connexion {
 	
 	//Attributs
 	private static Connection _instance = null;
 
-	//constructeur privé pour qu'il ne soit pas possible d'instencier la classe
 	private Connexion () 
-	{
-		
-	}
+	{}
 	
 	public static Connection getConnection(String url, String user, String pwd)
 	{
@@ -33,5 +29,117 @@ public class Connexion {
 			}
 		}
 		return _instance;	
+}
+```
+
+un second design pattern utile dans la gestion de base de données est le Data Access Object (DAO)
+
+```JAVA
+public class DAO_Ville implements IDAO<Ville> 
+{
+	final static String url = "jdbc:mysql://151.80.59.182:3306/restaurant?serverTimezone=UTC"; 
+	final static String user = "m2ig1";
+	final static String pwd = "m2iFormation" ;
+
+	private static Connection _Cnn = Connexion.getConnection(url, user, pwd);
+	
+	@Override
+	public int Create(Ville obj) {
+                int rep = -1; 
+		//Squelete de la requete SQL
+		String chSql_insert = Utilitaire2.GenereCreateSql("ville") ;
+		try { 
+			PreparedStatement ps = _Cnn.prepareStatement(chSql_insert);
+			//Remplissage de la requete SQL
+			ps.setInt(1, obj.getID_Ville());					
+			ps.setString(2, obj.getNom());
+			//Execution de la requete
+			rep = ps.executeUpdate();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return rep;	
+	}
+
+	@Override
+	public Ville Retreive(int id) {
+		Ville rep = null;
+		String chSql = Utilitaire2.GenereReadSql("ville");
+		try {
+			PreparedStatement ps = _Cnn.prepareStatement(chSql);
+			ps.setInt(1, id);
+			ResultSet rs = ps.executeQuery();
+			
+			if(rs.next())
+			{
+				int id_ville = rs.getInt(1);
+				String nom = rs.getString(2);				
+				rep = new Ville(id_ville, nom);
+			}
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}		
+		return rep;
+	}
+
+	@Override
+	public List<Ville> RetreiveAll() {
+		ArrayList<Ville> rep = new ArrayList<Ville>();
+		String chSql = Utilitaire2.GenereReadAllSql("ville");
+		try {
+			Statement s = _Cnn.createStatement();
+			ResultSet rs = s.executeQuery(chSql);
+			while(rs.next())
+			{
+				int id_ville = rs.getInt(1);
+				String nom = rs.getString(2);
+				
+				rep.add(new Ville(id_ville, nom));
+			}
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return rep;
+	}
+
+	@Override
+	public int Update(Ville obj) 
+	{
+		int rep = -1;
+		String chSql = Utilitaire2.GenereUpdateSql("ville");
+		
+		try {
+			PreparedStatement ps = _Cnn.prepareStatement(chSql);
+			
+			ps.setString(1, obj.getNom());
+			ps.setInt(2, obj.getID_Ville());
+			
+			rep=ps.executeUpdate();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return rep;
+	}
+
+	@Override
+	public int Delete(int id) {
+		int rep = -1;
+		String chSql = Utilitaire2.GenereDeleteSql("ville");
+		
+		PreparedStatement ps;
+		try {
+			ps = _Cnn.prepareStatement(chSql);
+			ps.setInt(1, id);
+			rep=ps.executeUpdate();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return rep;
+	}
 }
 ```
