@@ -1,5 +1,15 @@
+# introduction
+
 Java Database Connectivity est une API pour l’accès aux bases de données relationnelles avec le langage SQL. Conforme au standard SQL-92. Pour l’accès à une base dont le modèle de données est très simple.
 Permet 3 « choses » :
 * Établir une connexion avec une BDD
 * Envoyer des instructions SQL
 * Traiter les résultats
+
+# Histoire
+
+Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
+* JDBC 1.1 : février 1997 (partie du JDK 1.1)
+* JDBC 4.0 (Java SE 6) : décembre 2006
+* JDBC 4.1 (Java SE 7) : juillet 2011
+* JDBC 4.2 (Java SE 8): mars 2014
