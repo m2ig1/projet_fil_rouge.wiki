@@ -33,8 +33,3 @@ En cliquant sur "Ajouter un élément", l'utilisateur sera redirigé vers un for
 Liste exhaustive des catégories: salades, entrées, viandes, poissons, fromages, desserts.
 Pour chaque restaurant, un lien "Modifier" autorisera l'utilisateur à mettre à jour les informations
 concernant le restaurant choisi.
-
-***
-
-### Modèle Conceptuel de Données (MCD)
-![Gestion des restaurants Lyonnais](https://www.anouvene.com/wp-content/uploads/2019/04/mcd.png)
