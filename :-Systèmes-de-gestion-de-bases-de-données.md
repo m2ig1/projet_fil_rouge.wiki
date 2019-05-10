@@ -12,8 +12,16 @@ Diagrammes avec deux grands points :
 
 
 ### Définitions
--Langage déclaratif et modèle relationnel
--Distinction entre SGBD et SGBR
+
+Deux grands paradigmes de programmation
+* **Langage déclaratif** :
+Centré sur la description du problème à résoudre
+
+* **Langage impératif**
+Précise les procédures avec les états et les commandes qui modifient ces états 
+
+modèle relationnel
+-Distinction entre SGBD et SGBDR
   
 
 
