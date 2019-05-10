@@ -14,11 +14,9 @@ Diagrammes avec deux grands points :
 ### Définitions
 
 Deux grands paradigmes de programmation
-* **Langage déclaratif** :
-Centré sur la description du problème à résoudre
+* **Langage déclaratif** : centré sur la description du problème à résoudre
 
-* **Langage impératif**
-Précise les procédures avec les états et les commandes qui modifient ces états 
+* **Langage impératif** : précise les procédures avec les états et les commandes qui modifient ces états 
 
 modèle relationnel
 -Distinction entre SGBD et SGBDR
