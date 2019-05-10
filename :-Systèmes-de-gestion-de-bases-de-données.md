@@ -20,8 +20,7 @@ Deux grands paradigmes de programmation
 
 **Modèles relationnelles** : permettent de stocker toutes les données dans des tables structurées avec des relations qui lient les tables entre elles.
 
-modèle relationnel
--Distinction entre SGBD et SGBDR
+Un **système de Gestion de Bases de Données relationnelles** (SGBDR) est un type de particulier de SGBD. Le SGBDR organise les différentes données sous forme de tables en deux dimensions.
   
 
 
