@@ -32,7 +32,7 @@ Extraire les données via les requêtes imbriquées,
 
 ### Quelles sont les types de données SQL ?
 
-Faire un tableau affichant les différents types de données
+(Faire un tableau pour chaque grand point de la liste ci-dessous)
 
 1. les nombres entiers 
 
