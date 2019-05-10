@@ -33,3 +33,12 @@ Extraire les données via les requêtes imbriquées,
 ### Quelles sont les types de données SQL ?
 
 Faire un tableau affichant les différents types de données
+
+1. les nombres entiers 
+
+2. Les nombres décimaux
+
+3. Les caractères et les chaines de caractères
+
+4. les dates
+
