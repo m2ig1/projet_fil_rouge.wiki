@@ -18,6 +18,8 @@ Deux grands paradigmes de programmation
 
 * **Langage impératif** : précise les procédures avec les états et les commandes qui modifient ces états 
 
+**Modèles relationnelles** : permettent de stocker toutes les données dans des tables structurées avec des relations qui lient les tables entre elles.
+
 modèle relationnel
 -Distinction entre SGBD et SGBDR
   
