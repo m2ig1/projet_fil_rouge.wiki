@@ -25,8 +25,10 @@ CREATE DATABASE restaurant;
 * Suppression d'un enregistrement 
 
 Exemple de requêtes plus complexes :
+Extraire les données via les requêtes imbriquées, 
 * Les conditions avec les opérateurs or et and 
 * la jointure
+* clés étrangères
 
 ### Quelles sont les types de données SQL ?
 
