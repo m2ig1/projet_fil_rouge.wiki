@@ -4,7 +4,7 @@ SQL (Structured Query language) est un **langage d'accès normalisé aux bases d
 
 ## Quels sont les éléments permettant au langage SQL d'être basé sous un modèle relationnel ?
 
-### Les tables 
+### Tables 
  
 Sous SQL, les bases de données sont constituées de **tables**. En effet, chaque table est composée de lignes et de colonne permettant d'organiser les données. Chaque colonne correspond à un **champs de données** (des catégories d'information dîtes des attributs) et chaque ligne à un **enregistrement**. Le langage de définition de SQL permet de créer et de modifier les différentes bases de données et les tables.  
 
@@ -29,7 +29,13 @@ La **clé primaire** ressemble à un index unique :
 Mais elle possède des spécificités : 
 * Elle permet d'identifier chaque ligne de manière unique 
 * Donc, elle n'admet pas de valeurs nulles
-* Elle est difficile à mettre à jour 
+* Elle est difficile à mettre à jour
+
+### Clés étrangères
+
+Un clés étrangère permet de gérer des relations entre plusieurs tables, ce qui garantit la cohérence des données.
+
+Elle représente un ou plusieurs champs d'une table qui pointe sur une clés primaire d'une autre table 
 
 ## Les requêtes
 SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide de **requêtes** de sélectionner, d'insérer, de modifier ou de supprimer des données dans une table. C'est donc grâce à ces requêtes, répondant à une syntaxe précise, que l'on manipule ces tables. ces requêtes vont interroger le serveur de la base de données.
