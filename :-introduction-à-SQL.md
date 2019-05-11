@@ -21,6 +21,9 @@ Pourquoi il est crée et stocké une** structure spéciale pour l'index** ? En f
 Dans une table, il est possible que l'**index soit unique**, celui-ci garantit alors l'**unicité d'une colonne**, ce qui engendre que chaque ligne de la table devient unique.
 
 ### Clés primaires
+La clé primaire ressemble à un index unique mais possède des spécificités : 
+* Elle a le même contrainte d'unicité que l'index unique
+* Elle peu
 
 ## Les requêtes
 SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide de **requêtes** de sélectionner, d'insérer, de modifier ou de supprimer des données dans une table. C'est donc grâce à ces requêtes, répondant à une syntaxe précise, que l'on manipule ces tables. ces requêtes vont interroger le serveur de la base de données.
