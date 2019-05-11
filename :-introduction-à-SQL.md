@@ -70,7 +70,7 @@ CREATE TABLE Restaurant(
 	,CONSTRAINT Restaurant_Carte_AK UNIQUE (id_carte)
 )ENGINE=InnoDB; 
 ```
-*Création du premier enregistrement
+* Création du premier enregistrement
 ```sql
  INSERT INTO Restaurant ( id_restaurant, nom_restaurant, date_creation, id_ville, id_specialite, login, id_carte)
 VALUES ('1','PaulBocuse','2019-05-11 11:45:00', '3','4','connectionbocuse', '3' );
@@ -85,9 +85,12 @@ WHERE id_restaurant=1;
 ```sql
 SELECT nom_restaurant FROM Restaurant;
 ```
-* Mise à jour d'un enregistrement 
+* Mise à jour d'un enregistrement
 ```sql
-
+-- changement du nom du restaurant ainsi que l'id carte
+UPDATE restaurant
+SET nom_restaurant = 'Les 4 saisons', date_creation = '2019-05-11 11:45:00', id_ville = '3', id_specialite = '4', login ='connectionbocuse', id_carte ='2'
+WHERE id_restaurant = 1;
 ```
 * Suppression d'un enregistrement 
 ```sql
