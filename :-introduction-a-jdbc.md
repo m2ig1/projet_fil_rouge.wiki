@@ -13,3 +13,8 @@ Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
 * JDBC 4.0 (Java SE 6) : décembre 2006
 * JDBC 4.1 (Java SE 7) : juillet 2011
 * JDBC 4.2 (Java SE 8): mars 2014
+
+# Pilote
+
+JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote lui fournissant un point d'entré dans le SGBD
+<image>
