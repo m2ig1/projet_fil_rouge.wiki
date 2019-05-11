@@ -46,7 +46,30 @@ Exemple de requêtes simples :
 ```sql
 CREATE DATABASE restaurant;
 ```
-* Création d'une table 
+* Création d'une table
+```sql
+CREATE TABLE Restaurant(
+
+-- Les différents champs de la table
+        id_restaurant  Int  Auto_increment  NOT NULL ,
+        nom_restaurant Varchar (250) NOT NULL ,
+        date_creation  Datetime NOT NULL ,
+        id_ville       Int NOT NULL ,
+        id_specialite  Int NOT NULL ,
+        login          Varchar (50) NOT NULL ,
+        id_carte       Int NOT NULL
+	
+--La clès primaire
+	,CONSTRAINT Restaurant_PK PRIMARY KEY (id_restaurant)
+
+--Les différentes clès étrangères
+	,CONSTRAINT Restaurant_Ville_FK FOREIGN KEY (id_ville) REFERENCES Ville(id_ville)
+	,CONSTRAINT Restaurant_Specialite0_FK FOREIGN KEY (id_specialite) REFERENCES Specialite(id_specialite)
+	,CONSTRAINT Restaurant_Gestionnaire1_FK FOREIGN KEY (login) REFERENCES Gestionnaire(login)
+	,CONSTRAINT Restaurant_Carte2_FK FOREIGN KEY (id_carte) REFERENCES Carte(id_carte)
+	,CONSTRAINT Restaurant_Carte_AK UNIQUE (id_carte)
+)ENGINE=InnoDB; 
+```
 * Récupération complète d'un enregistrement 
 * Récupération d'un enregistrement mais affichage seulement d'une colonne
 * Mise à jour d'un enregistrement 
