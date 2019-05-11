@@ -17,7 +17,7 @@ Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
 # Pilote
 
 JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote lui fournissant un point d'entré dans le SGBD
--image1-
+-image tableau pilote-
 
 # Les requetes en JDBC
 
