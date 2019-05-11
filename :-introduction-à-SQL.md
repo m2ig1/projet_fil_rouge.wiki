@@ -24,7 +24,7 @@ Dans une table, il est possible que l'**index soit unique**, celui-ci garantit a
 
 La **clé primaire** ressemble à un index unique : 
 * Elle a le même contrainte d'unicité que l'index unique
-* Elle peut composée une ou plusieurs colonnes comme l'index
+* Elle peut être composée d'une ou plusieurs colonnes comme l'index
 
 Mais elle possède des spécificités : 
 * Elle permet d'identifier chaque ligne de manière unique 
