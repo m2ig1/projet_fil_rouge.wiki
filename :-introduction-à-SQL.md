@@ -35,7 +35,7 @@ Mais elle possède des spécificités :
 
 Un clés étrangère permet de gérer des relations entre plusieurs tables, ce qui garantit la cohérence des données.
 
-Elle représente un ou plusieurs champs d'une table qui pointe sur une clés primaire d'une autre table 
+Elle représente un ou plusieurs champs d'une table qui pointe sur une clés primaire d'une autre table .
 
 ## Les requêtes
 SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide de **requêtes** de sélectionner, d'insérer, de modifier ou de supprimer des données dans une table. C'est donc grâce à ces requêtes, répondant à une syntaxe précise, que l'on manipule ces tables. ces requêtes vont interroger le serveur de la base de données.
