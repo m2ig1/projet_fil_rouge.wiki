@@ -14,11 +14,11 @@ Exemple de tables de données
 
 Un **index** est une structure de données qui reprend la liste ordonnée des valeurs auxquelles il se rapporte. 
 
-Dans cette structure les valeurs sont triées, ce qui permet d'accéder à chacune de ces valeurs de manière efficace et rapide.
+Dans cette structure les **valeurs sont triées**, ce qui permet d'**accéder** à chacune de ces valeurs de manière **efficace et rapide**.
 
-Pourquoi il est crée et stocké une structure spéciale pour l'index ? En fait, il peut y avoir plusieurs index sur une même table, ce qui change l'ordre des lignes. Un index peut contenir la valeur de plusieurs colonnes. 
+Pourquoi il est crée et stocké une** structure spéciale pour l'index** ? En fait, il peut y avoir plusieurs index sur une même table, ce qui change l'ordre des lignes. Un index peut contenir la valeur de plusieurs colonnes. 
 
-Dans une table, il est possible que l'index soit unique, celui-ci garantit alors l'unicité d'une colonne, ce qui engendre que chaque ligne de la table devient unique.
+Dans une table, il est possible que l'**index soit unique**, celui-ci garantit alors l'**unicité d'une colonne**, ce qui engendre que chaque ligne de la table devient unique.
 
 ### Clés primaires
 
