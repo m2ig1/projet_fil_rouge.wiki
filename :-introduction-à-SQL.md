@@ -71,9 +71,24 @@ CREATE TABLE Restaurant(
 )ENGINE=InnoDB; 
 ```
 * Récupération complète d'un enregistrement 
+```sql
+--Recupération du 1er enregistrement
+SELECT * FROM Restaurant
+WHERE id_restaurant=1;
+```
 * Récupération d'un enregistrement mais affichage seulement d'une colonne
+```sql
+SELECT nom_restaurant FROM Restaurant;
+```
 * Mise à jour d'un enregistrement 
+```sql
+
+```
 * Suppression d'un enregistrement 
+```sql
+--Effacement du 2ème enregistrement 
+DELETE FROM restaurant WHERE id_restaurant=2;
+```
 
 Exemple de requêtes plus complexes :
 Extraire les données via les requêtes imbriquées, 
