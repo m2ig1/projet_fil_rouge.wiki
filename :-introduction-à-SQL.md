@@ -6,7 +6,7 @@ SQL (Structured Query language) est un **langage d'accès normalisé aux bases d
 
 ### Les tables 
  
-SQL est un langage relationnel puisque les bases de données sont constituées de **tables**. En effet, chaque table est composée de lignes et de colonne permettant d'organiser les données. Chaque colonne correspond à un **champs de données** (des catégories d'information dîtes des attributs) et chaque ligne à un **enregistrement**. Le langage de définition de SQL permet de créer et de modifier les différentes bases de données et les tables.  
+Sous SQL, les bases de données sont constituées de **tables**. En effet, chaque table est composée de lignes et de colonne permettant d'organiser les données. Chaque colonne correspond à un **champs de données** (des catégories d'information dîtes des attributs) et chaque ligne à un **enregistrement**. Le langage de définition de SQL permet de créer et de modifier les différentes bases de données et les tables.  
 
 Exemple de tables de données
 
