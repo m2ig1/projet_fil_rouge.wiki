@@ -44,7 +44,7 @@ Exemple de requêtes simples :
 
 * Création d'une base de données
 ```sql
-CREATE DATABASE restaurant;
+CREATE DATABASE Restaurant;
 ```
 * Création d'une table
 ```sql
