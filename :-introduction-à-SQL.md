@@ -1,7 +1,8 @@
-### Définition de SQL
+## Définition de SQL
 
 SQL (Structured Query language) est un **langage d'accès normalisé aux bases de données**. Il a été crée en 1974 par Donald D. Chamberlin et Raymond F. Boyce. Il n'est pas à proprement parlé un langage de programmation mais plutôt **une interface standard permettant d'interagir avec les bases de données**. Une base de données est un ensemble de données stockées et organisées pour que ces dernières soient **facilement consultables**, **gérables et mises à jour.**
 
+## Les éléments principaux créés
 
 ### Les tables 
  
@@ -9,7 +10,17 @@ SQL est un langage relationnel puisque les bases de données sont constituées d
 
 Exemple de tables de données
 
-### Les requêtes
+### Index
+
+Un **index ** est une structure de données qui reprend la liste ordonnée des valeurs auxquelles il se rapporte. 
+Dans cette structure les valeurs sont triées, ce qui permet d'accéder à chacune de ces valeurs de manière efficace et rapide.
+Pourquoi il est crée et stocké une structure spéciale pour l'index ? En fait, il peut y avoir plusieurs index sur une même table, ce qui change l'ordre des lignes. 
+Un index peut contenir la valeur de plusieurs colonnes. 
+Dans une table, il est possible que l'index soit unique, celui-ci garantit alors l'unicité d'une colonne, ce qui engendre que chaque ligne de la table devient unique.
+
+### Clés primaires
+
+## Les requêtes
 SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide de **requêtes** de sélectionner, d'insérer, de modifier ou de supprimer des données dans une table. C'est donc grâce à ces requêtes, répondant à une syntaxe précise, que l'on manipule ces tables. ces requêtes vont interroger le serveur de la base de données.
 
 Exemple de requêtes simples :
@@ -30,7 +41,7 @@ Extraire les données via les requêtes imbriquées,
 * la jointure
 * clés étrangères
 
-### Quelles sont les types de données SQL ?
+## Quelles sont les types de données SQL ?
 
 (Faire un tableau pour chaque grand point de la liste ci-dessous)
 
