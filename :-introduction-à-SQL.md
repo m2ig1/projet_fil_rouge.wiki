@@ -70,6 +70,11 @@ CREATE TABLE Restaurant(
 	,CONSTRAINT Restaurant_Carte_AK UNIQUE (id_carte)
 )ENGINE=InnoDB; 
 ```
+*Création du premier enregistrement
+```sql
+ INSERT INTO restaurant ( id_restaurant, nom_restaurant, date_creation, id_ville, id_specialite, login, id_carte)
+VALUES ('1','PaulBocuse','2019-05-11 11:45:00', '3','4','connectionbocuse', '3' );
+```
 * Récupération complète d'un enregistrement 
 ```sql
 --Recupération du 1er enregistrement
