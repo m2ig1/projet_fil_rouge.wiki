@@ -17,4 +17,10 @@ Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
 # Pilote
 
 JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote lui fournissant un point d'entré dans le SGBD
-<image>
+-image-
+
+# Les requetes en JDBC
+
+* Statement. Pour construire une requête one shot qui sera construite et soumise à la BDD.
+* PreparedStatement. Pour construire une requête paramétrée, avec des parties variables. Exécution rapide. Meilleure portabilité.
+
