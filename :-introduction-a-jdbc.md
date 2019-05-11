@@ -1,6 +1,6 @@
 # introduction
 
-Java Database Connectivity est une API pour l’accès aux bases de données relationnelles avec le langage SQL. Conforme au standard SQL-92. Pour l’accès à une base dont le modèle de données est très simple.
+Java Database Connectivity est une API pour l’accès aux bases de données avec le langage SQL. Conforme au standard SQL-92. 
 Permet 3 « choses » :
 * Établir une connexion avec une BDD
 * Envoyer des instructions SQL
@@ -17,7 +17,7 @@ Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
 # Pilote
 
 JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote lui fournissant un point d'entré dans le SGBD
--image-
+-image1-
 
 # Les requetes en JDBC
 
