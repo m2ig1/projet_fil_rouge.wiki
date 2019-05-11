@@ -21,6 +21,6 @@ JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote 
 
 # Les requetes en JDBC
 
-* Statement. Pour construire une requête one shot qui sera construite et soumise à la BDD.
-* PreparedStatement. Pour construire une requête paramétrée, avec des parties variables. Exécution rapide. Meilleure portabilité.
+* **Statement** : Pour construire une requête unique qui sera construite et soumise à la BDD.
+* **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables. Exécution rapide. Meilleure portabilité.
 
