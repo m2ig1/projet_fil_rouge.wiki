@@ -4,7 +4,7 @@ SQL (Structured Query language) est un **langage d'accès normalisé aux bases d
 
 Une base de données est un ensemble de données stockées et organisées pour que ces dernières soient **facilement consultables**, **gérables et mises à jour.**
 
-## Quels sont les éléments permettant au langage SQL d'être basé sous un modèle relationnel ?
+## Liens entre langage SQL et modèle relationnel 
 
 ### Tables 
  
