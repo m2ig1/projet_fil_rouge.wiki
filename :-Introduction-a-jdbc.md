@@ -22,5 +22,11 @@ JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote 
 # Les requetes en JDBC
 
 * **Statement** : Pour construire une requête unique qui sera construite et soumise à la BDD.
-* **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables. Exécution rapide. Meilleure portabilité.
+```JAVA
+statement s = "SELECT FROM ville"
+```
+* **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables qui pouront être remplie avec le méthode setInt, setString, setFloat, setObject ...
+```JAVA
+PreparedStatement ps = "INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)";
+```
 
