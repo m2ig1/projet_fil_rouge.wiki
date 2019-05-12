@@ -91,14 +91,14 @@ SELECT nom_restaurant FROM Restaurant;
 * Mise à jour d'un enregistrement
 ```sql
 -- changement du nom du restaurant ainsi que l'id carte
-UPDATE restaurant
+UPDATE Restaurant
 SET nom_restaurant = 'Les 4 saisons', date_creation = '2019-05-11 11:45:00', id_ville = '3', id_specialite = '4', login ='connectionbocuse', id_carte ='2'
 WHERE id_restaurant = 1;
 ```
 * Suppression d'un enregistrement 
 ```sql
 --Effacement du 2ème enregistrement 
-DELETE FROM restaurant WHERE id_restaurant=2;
+DELETE FROM Restaurant WHERE id_restaurant=2;
 ```
 
 Requêtes plus complexes : extraire les données via les requêtes imbriquées 
@@ -110,15 +110,15 @@ Objectif : Afficher sur une même table le descriptif de la carte et le nom du r
 Le point commun entre la table restaurant et la table carte est la clé id_carte. Pour la carte, id_carte est la clé primaire. Pour le restaurant l'id_carte est une clé étrangère. 
 
 ```sql
-SELECT restaurant.nom_restaurant, carte.description 
-FROM restaurant INNER JOIN carte 
-ON restaurant.id_carte = carte.id_carte
+SELECT Restaurant.nom_restaurant, Carte.description 
+FROM Restaurant INNER JOIN Carte 
+ON Restaurant.id_carte = Carte.id_carte
 ```
 * Conditions combinées 
 
 Afficher les enregistrements de la table restaurant seulement si l'id_ville = 1 et (l'id_carte = 1 ou l'id_carte = 2)
 ```sql
-SELECT * FROM restaurant
+SELECT * FROM Restaurant
 WHERE id_ville = '1' AND (id_carte='1' OR id_carte='2');
 ```
 
