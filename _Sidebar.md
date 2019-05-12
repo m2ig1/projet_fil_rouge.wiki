@@ -7,9 +7,10 @@
 
 ## SQL 
 ----- **Théorie**:
-* [Introduction SQL](./%3A-introduction-à-SQL)
 * [Système de Gestion de Base de Données](./%3A-Systèmes-de-gestion-de-bases-de-données)
-* [Utilisation MySQL](./%3A-Utilisation-MySQL)
+* [Introduction SQL](./%3A-introduction-à-SQL)
+
+
 
 
 ----- **Pratique**:
