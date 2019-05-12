@@ -117,7 +117,8 @@ FROM restaurant INNER JOIN carte
 ON restaurant.id_carte = carte.id_carte
 ```
 * Conditions combinées 
-Afficher les enregistrements de la table restaurant seulement si l'id_ville = 1 et l'id_carte = 1 ou l'id_carte = 2
+
+Afficher les enregistrements de la table restaurant seulement si l'id_ville = 1 et (l'id_carte = 1 ou l'id_carte = 2)
 ```sql
 SELECT * FROM restaurant
 WHERE id_ville = '1' AND (id_carte='1' OR id_carte='2');
