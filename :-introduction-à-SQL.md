@@ -35,7 +35,7 @@ Mais elle possède des spécificités :
 
 ### Clés étrangères
 
-Un clés étrangère permet de gérer des relations entre plusieurs tables, ce qui garantit la cohérence des données.
+Une clé étrangère permet de gérer des relations entre plusieurs tables, ce qui garantit la cohérence des données.
 
 Elle représente un ou plusieurs champs d'une table qui pointe sur une clés primaire d'une autre table .
 
