@@ -15,7 +15,7 @@ Créé par Sun Microsystems en février 1997 et racheté par Oracle corporation.
 # Pilote
 
 JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote lui fournissant un point d'entré dans le SGBD
-[https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_pilote.png](https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_pilote.png)
+![Pilotes](https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_pilote.png)
 
 # Les requetes en JDBC
 
