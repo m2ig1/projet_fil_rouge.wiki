@@ -21,12 +21,8 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
   <!-- SQL -->
   <sql>
     <theorie>
-      <point>Historique des **SGDB**(Système de Gestion des Bases de Données)</point>
-      <point>Normes</point>
-      <point>Définitions</point>
-      <point>Types</point>
-      <point>Les mots clés</point>
-      <point>Connexion à une BDD</point>
+      <point>**SGDB**(Système de Gestion des Bases de Données)</point>
+      <point>Introduction SQL</point>
     </theorie>
     <pratique info="Mise en place d'une base de données basé sur le projet fil rouge  - Restaurants Lyonnais">
       <point>Création de la base de données "restaurant"</point>
@@ -47,12 +43,8 @@ Dans le cadre de la formation intensive de développeur JAVA EE de trois mois au
   <!-- JDBC -->
   <jdbc>
     <theorie>
-      <point>Architecture de JDBC (le DriverManager, les URL JDBC, les types de drivers)</point>
-      <point>Histoire</point>
-      <point>Définitions</point>
-      <point>Pourquoi JDBC?</point>
-      <point>Architecture</point>
-      <point>Utilisations</point>
+      <point>Introduction à JDBC (le DriverManager, les URL JDBC, les types de drivers)</point>
+      <point>Design Pattern</point>
     </theorie>
     <pratique info="Application - Restaurants Lyonnais">
       <point>Utilisation de JDBC dans l'application "Restaurant"</point>
