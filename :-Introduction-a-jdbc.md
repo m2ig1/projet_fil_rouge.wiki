@@ -29,4 +29,3 @@ Statement s = "SELECT FROM ville"
 ```JAVA
 PreparedStatement ps = "INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)";
 ```
-`PreparedStatement ps = "INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)";`
