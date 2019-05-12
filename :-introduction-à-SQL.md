@@ -12,7 +12,7 @@ Sous SQL, les bases de données sont constituées de **tables**. En effet, chaqu
 
 Le langage de définition de SQL permet de créer et de modifier les différentes bases de données et les tables.  
 
-Exemple de tables de données
+(Image : structure de la table restaurant)
 
 ### Index
 
@@ -126,7 +126,7 @@ WHERE id_ville = '1' AND (id_carte='1' OR id_carte='2');
 
 ## Quelles sont les types de données SQL ?
 
-(Faire un tableau pour chaque grand point de la liste ci-dessous)
+(4 Images : type de données)
 
 1. les nombres entiers 
 
