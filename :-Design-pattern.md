@@ -38,7 +38,7 @@ il contient en attributs les paramètres de connexion à la base de données :
 ```JAVA
 public class DAO_Ville implements IDAO<Ville> 
 {
-	final static String url = "jdbc:mysql://**ip_server**:3306/restaurant?serverTimezone=UTC"; 
+	final static String url = "jdbc:mysql://ip_server:3306/restaurant?serverTimezone=UTC"; 
 	final static String user = "xxx";
 	final static String pwd = "xxx" ;
 
