@@ -1,5 +1,3 @@
-# introduction
-
 Java Database Connectivity est une API pour l’accès aux bases de données avec le langage SQL. Conforme au standard SQL-92. 
 Permet 3 « choses » :
 * Établir une connexion avec une BDD
