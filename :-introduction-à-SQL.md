@@ -37,7 +37,7 @@ Mais elle possède des spécificités :
 
 Une clé étrangère permet de gérer des relations entre plusieurs tables, ce qui garantit la cohérence des données.
 
-Elle représente un ou plusieurs champs d'une table qui pointe sur une clés primaire d'une autre table .
+Elle représente un ou plusieurs champs d'une table qui pointe sur une clé primaire d'une autre table .
 
 ## Les requêtes
 SQL est un langage de manipulation de données (LMD), il permet donc, à l'aide de **requêtes** de sélectionner, d'insérer, de modifier ou de supprimer des données dans une table. 
@@ -62,10 +62,10 @@ CREATE TABLE Restaurant(
         login          Varchar (50) NOT NULL ,
         id_carte       Int NOT NULL
 	
---La clès primaire
+--La clé primaire
 	,CONSTRAINT Restaurant_PK PRIMARY KEY (id_restaurant)
 
---Les différentes clès étrangères
+--Les différentes clés étrangères
 	,CONSTRAINT Restaurant_Ville_FK FOREIGN KEY (id_ville) REFERENCES Ville(id_ville)
 	,CONSTRAINT Restaurant_Specialite0_FK FOREIGN KEY (id_specialite) REFERENCES Specialite(id_specialite)
 	,CONSTRAINT Restaurant_Gestionnaire1_FK FOREIGN KEY (login) REFERENCES Gestionnaire(login)
