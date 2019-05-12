@@ -1,6 +1,7 @@
 ## Définition de SQL
 
 SQL (Structured Query language) est un **langage d'accès normalisé aux bases de données**. Il a été crée en 1974 par Donald D. Chamberlin et Raymond F. Boyce. Il n'est pas à proprement parlé un langage de programmation mais plutôt **une interface standard permettant d'interagir avec les bases de données**. 
+
 Une base de données est un ensemble de données stockées et organisées pour que ces dernières soient **facilement consultables**, **gérables et mises à jour.**
 
 ## Quels sont les éléments permettant au langage SQL d'être basé sous un modèle relationnel ?
