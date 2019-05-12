@@ -25,7 +25,7 @@ JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote 
 ```JAVA
 Statement s = "SELECT FROM ville"
 ```
-* **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables qui pouront être remplie avec le méthode setInt, setString, setFloat, setObject ...
+* **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables qui pouront être remplie avec les méthodes setInt, setString, setFloat, setObject ...
 ```JAVA
 PreparedStatement ps = "INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)";
 ```
