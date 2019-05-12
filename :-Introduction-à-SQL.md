@@ -10,7 +10,8 @@ Sous SQL, les bases de données sont constituées de **tables**. En effet, chaqu
 
 Le langage de définition de SQL permet de créer et de modifier les différentes bases de données et les tables.  
 
-Structure de la table restaurant
+Structure de la table restaurant :
+
 ![Structure de la table restaurant](https://www.anouvene.com/wp-content/uploads/2019/05/Structure_table_restaurant.png)
 
 ### Index
@@ -125,17 +126,17 @@ WHERE id_ville = '1' AND (id_carte='1' OR id_carte='2');
 
 ## Quelles sont les types de données SQL ?
 
-1. les nombres entiers 
+1. les nombres entiers :
 
 https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_entier.png
 
-2. Les nombres décimaux
+2. Les nombres décimaux :
 
 https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_decimaux.png
 
-3. Les caractères et les chaines de caractères
+3. Les caractères et les chaines de caractères :
 
 https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_chaine.png
 
-4. les dates
+4. les dates :
 
