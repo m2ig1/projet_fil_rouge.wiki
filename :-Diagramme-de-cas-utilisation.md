@@ -1,1 +1,1 @@
-![Diagramme de cas utilisation restaurant](https://www.anouvene.com/wp-content/uploads/2019/05/dcu_restaurant.jpg)
+![Diagramme de cas utilisation restaurant](https://www.anouvene.com/wp-content/uploads/2019/05/dcu_restaurant.png)
