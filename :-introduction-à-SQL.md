@@ -75,7 +75,7 @@ CREATE TABLE Restaurant(
 ```
 * Création du premier enregistrement
 ```sql
- INSERT INTO Restaurant ( id_restaurant, nom_restaurant, date_creation, id_ville, id_specialite, login, id_carte)
+INSERT INTO Restaurant ( id_restaurant, nom_restaurant, date_creation, id_ville, id_specialite, login, id_carte)
 VALUES ('1','PaulBocuse','2019-05-11 11:45:00', '3','4','connectionbocuse', '3' );
 ```
 * Récupération complète d'un enregistrement 
@@ -101,7 +101,7 @@ WHERE id_restaurant = 1;
 DELETE FROM restaurant WHERE id_restaurant=2;
 ```
 
-Requêtes plus complexes : extraire les données via les requêtes imbriquées :
+Requêtes plus complexes : extraire les données via les requêtes imbriquées 
 
 * Jointure 
 
