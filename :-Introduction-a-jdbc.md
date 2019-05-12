@@ -23,10 +23,10 @@ JDBC est indépendant du SGBD, il est donc nécessaire de lui fournir le pilote 
 
 * **Statement** : Pour construire une requête unique qui sera construite et soumise à la BDD.
 ```JAVA
-statement s = "SELECT FROM ville"
+Statement s = "SELECT FROM ville"
 ```
 * **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables qui pouront être remplie avec le méthode setInt, setString, setFloat, setObject ...
 ```JAVA
 PreparedStatement ps = "INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)";
 ```
-
+`PreparedStatement ps = "INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)";`
