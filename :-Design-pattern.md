@@ -45,7 +45,7 @@ public class DAO_Ville implements IDAO<Ville>
 	private static Connection _Cnn = Connexion.getConnection(url, user, pwd);
 ```
 Ainsi que plusieurs méthodes permettant des opération sur cette base de donnée. 
-Parmi ses méthode il y a une méthode permettant de créer un objet dans une table de la BDD : 
+Parmi ses méthodes, la première permet d'ajouter une ligne dans une table de la BDD cette méthode prend en entrée l'objet à créer dans la table et retourne un entier indiquant le nombre de ligne ajouté à la table 
 ```JAVA
 	@Override
 	public int Create(Ville obj) {
@@ -66,7 +66,7 @@ Parmi ses méthode il y a une méthode permettant de créer un objet dans une ta
 		return rep;	
 	}
 ```
-
+Deux autres méthodes permettent de lire une ou toutes les ligne d'une table elles retourne donc un objet ou une liste d'objet correspondant au contenu de la table
 ```JAVA
 	@Override
 	public Ville Retreive(int id) {
