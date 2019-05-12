@@ -133,6 +133,7 @@ WHERE id_ville = '1' AND (id_carte='1' OR id_carte='2');
 2. Les nombres décimaux :
 
 ![Type de données : décimaux](https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_decimaux.png)
+
 3. Les caractères et les chaines de caractères :
 
 ![Type de données : chaines de caractères](https://www.anouvene.com/wp-content/uploads/2019/05/Tableau_chaine.png)
