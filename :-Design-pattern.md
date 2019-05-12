@@ -1,7 +1,7 @@
 Un design pattern (patron de conception) est un arrangement caractéristique de modules, reconnu comme bonne pratique en réponse à un problème de conception d'un logiciel. Il décrit une solution standard, utilisable dans la conception de différents logiciels. C'est la meilleure solution connue à un problème de conception récurrent.
 
-Il existe une multitude de design pattern, le plus simple à mettre en œuvre est le pattern Singleton.
-Le Singleton de connexion interdit les connexions multiple à la base de données (BDD), car cela ne sert à rien et consomme des ressources inutilement 
+Il existe une multitude de designs patterns, le plus simple à mettre en œuvre est le pattern singleton.
+Le singleton de connexion interdit les connexions multiples à la base de données (BDD), car cela ne sert à rien et consomme des ressources inutilement 
 ```java
 public class Connexion {
 	
@@ -33,7 +33,7 @@ public class Connexion {
 ```
 
 Un second design pattern utile dans la gestion de BDD est le Data Access Object (DAO). Il permet d’effectuer plusieurs opérations (créer, lire, modifier et supprimer) sur le contenue d'une BDD.
-il contient en attributs les paramètres de connexion à la base de donnée :
+il contient en attributs les paramètres de connexion à la base de données :
 
 ```JAVA
 public class DAO_Ville implements IDAO<Ville> 
@@ -111,7 +111,7 @@ Deux autres méthodes permettent de lire une ou toutes les lignes d'une table el
 		return rep;
 	}
 ```
-Le design pattern contient également une méthode permettant de modifier une ligne de la table, toute les colonne peuvent être modifier à l’exception de l'identifiant de la ligne. Cette méthode prend en entrée un objet qui permettra la modification de la ligne et retourne un entier qui représente le nombre  de ligne modifié.
+Ce design pattern contient également une méthode permettant de modifier une ligne de la table, toutes les colonnes peuvent être modifiées à l’exception de l'identifiant de la ligne. Cette méthode prend en entrée un objet qui permettra la modification de la ligne et retourne un entier qui représente le nombre de lignes modifié.
 ```JAVA
 	@Override
 	public int Update(Ville obj) 
@@ -133,7 +133,7 @@ Le design pattern contient également une méthode permettant de modifier une li
 		return rep;
 	}
 ```
-Pour terminer, le design pattern a une méthode permettant la suppression d'une ligne à partir de l'identifiant de celle ci.
+Pour terminer, ce design pattern a une méthode permettant la suppression d'une ligne à partir de l'identifiant de celle ci.
 ```JAVA
 	@Override
 	public int Delete(int id) {
