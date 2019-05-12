@@ -33,6 +33,7 @@ public class Connexion {
 ```
 
 Un second design pattern utile dans la gestion de BDD est le Data Access Object (DAO). Il permet d’effectuer plusieurs opérations (créer, lire, modifier et supprimer) sur le contenue d'une BDD.
+il contient en attributs les paramètres de connexion à la base de donnée :
 
 ```JAVA
 public class DAO_Ville implements IDAO<Ville> 
@@ -42,7 +43,10 @@ public class DAO_Ville implements IDAO<Ville>
 	final static String pwd = "m2iFormation" ;
 
 	private static Connection _Cnn = Connexion.getConnection(url, user, pwd);
-	
+```
+Ainsi que plusieurs méthodes permettant des opération sur cette base de donnée. 
+Parmi ses méthode il y a une méthode permettant de créer un objet dans une table de la BDD : 
+```JAVA
 	@Override
 	public int Create(Ville obj) {
                 int rep = -1; 
@@ -61,7 +65,9 @@ public class DAO_Ville implements IDAO<Ville>
 		}
 		return rep;	
 	}
+```
 
+```JAVA
 	@Override
 	public Ville Retreive(int id) {
 		Ville rep = null;
@@ -104,7 +110,9 @@ public class DAO_Ville implements IDAO<Ville>
 		}
 		return rep;
 	}
+```
 
+```JAVA
 	@Override
 	public int Update(Ville obj) 
 	{
@@ -124,7 +132,9 @@ public class DAO_Ville implements IDAO<Ville>
 		}
 		return rep;
 	}
+```
 
+```JAVA
 	@Override
 	public int Delete(int id) {
 		int rep = -1;
