@@ -101,11 +101,12 @@ DELETE FROM restaurant WHERE id_restaurant=2;
 
 * Requêtes plus complexes : extraire les données via les requêtes imbriquées, 
 
-**  Les conditions avec les opérateurs or et and 
+** Les conditions avec les opérateurs or et and 
 
-**  la jointure
+** Jointure
 
-Objectif : afficher sur une même table le descriptif de la carte et le nom du restaurant
+Objectif : Afficher sur une même table le descriptif de la carte et le nom du restaurant.
+
 Le point commun entre la table restaurant et la table carte est la clé id_carte. Pour la carte, id_carte est la clé primaire. Pour le restaurant l'id_carte est une clé étrangère. 
 
 ```sql
