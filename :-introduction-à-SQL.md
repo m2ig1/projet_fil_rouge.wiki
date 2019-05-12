@@ -99,14 +99,16 @@ WHERE id_restaurant = 1;
 DELETE FROM restaurant WHERE id_restaurant=2;
 ```
 
-requêtes plus complexes : extraire les données via les requêtes imbriquées, 
+* Requêtes plus complexes : extraire les données via les requêtes imbriquées, 
 
-* Les conditions avec les opérateurs or et and 
+**  Les conditions avec les opérateurs or et and 
 
-* la jointure
+**  la jointure
+
+Objectif : afficher sur une même table le descriptif de la carte et le nom du restaurant
+Le point commun entre la table restaurant et la table carte est la clé id_carte. Pour la carte, id_carte est la clé primaire. Pour le restaurant l'id_carte est une clé étrangère. 
+
 ```sql
--- Objectif : afficher sur une même table le descriptif de la carte et le nom du restaurant
--- Le point commun entre la table restaurant et la table carte est la clé id_carte. Pour la carte, id_carte est la clé primaire. Pour le restaurant l'id_carte est une clé étrangère.
 SELECT restaurant.`nom_restaurant`, carte.description FROM restaurant INNER JOIN carte ON restaurant.id_carte = carte.id_carte
 ```
 
