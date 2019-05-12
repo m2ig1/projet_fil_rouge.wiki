@@ -66,7 +66,7 @@ Parmi ses méthodes, la première permet d'ajouter une ligne dans une table de l
 		return rep;	
 	}
 ```
-Deux autres méthodes permettent de lire une ou toutes les ligne d'une table elles retourne donc un objet ou une liste d'objet correspondant au contenu de la table
+Deux autres méthodes permettent de lire une ou toutes les lignes d'une table elle retourne donc un objet ou une liste d'objets correspondant au contenu de la table
 ```JAVA
 	@Override
 	public Ville Retreive(int id) {
@@ -111,7 +111,7 @@ Deux autres méthodes permettent de lire une ou toutes les ligne d'une table ell
 		return rep;
 	}
 ```
-
+Le design pattern contient également une méthode permettant de modifier une ligne de la table, toute les colonne peuvent être modifier à l’exception de l'identifiant de la ligne. Cette méthode prend en entrée un objet qui permettra la modification de la ligne et retourne un entier qui représente le nombre  de ligne modifié.
 ```JAVA
 	@Override
 	public int Update(Ville obj) 
@@ -133,7 +133,7 @@ Deux autres méthodes permettent de lire une ou toutes les ligne d'une table ell
 		return rep;
 	}
 ```
-
+Pour terminer, le design pattern a une méthode permettant la suppression d'une ligne à partir de l'identifiant de celle ci.
 ```JAVA
 	@Override
 	public int Delete(int id) {
