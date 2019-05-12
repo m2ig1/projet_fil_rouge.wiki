@@ -23,9 +23,6 @@
 ----- **Théorie**:
 * [Introduction à JDBC](./%3A-introduction-a-jdbc)
 * [Design pattern](./%3A-design-pattern)
-* [Pourquoi JDBC](./%3A-pourquoi-jdbc)
-* [Architecture](./%3A-architecture)
-* [Utilisations](./%3A-utilisations)
 
 ----- **Pratique**:
 * En cours ...
