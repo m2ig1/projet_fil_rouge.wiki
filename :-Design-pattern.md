@@ -40,7 +40,7 @@ public class DAO_Ville implements IDAO<Ville>
 {
 	final static String url = "jdbc:mysql://ip_server:3306/restaurant?serverTimezone=UTC"; 
 	final static String user = "xxx";
-	final static String pwd = "xxx" ;
+	final static String pwd = "xxx";
 
 	private static Connection _Cnn = Connexion.getConnection(url, user, pwd);
 ```
