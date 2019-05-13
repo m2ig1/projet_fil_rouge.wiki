@@ -25,5 +25,6 @@ Statement s = _Cnn.prepareStatement("SELECT FROM ville");
 ```
 * **PreparedStatement** : Pour construire une requête paramétrée, avec des parties variables qui pouront être remplie avec les méthodes setInt, setString, setFloat, setObject ...
 ```JAVA
-PreparedStatement ps = _Cnn.prepareStatement("INSERT INTO ville (id_ville, nom_ville) VALUES (?,?)");
+PreparedStatement ps = _Cnn.prepareStatement("INSERT INTO ville 
+                       (id_ville, nom_ville) VALUES (?,?)");
 ```
