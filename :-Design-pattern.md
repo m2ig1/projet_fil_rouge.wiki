@@ -153,3 +153,5 @@ Pour terminer, ce design pattern a une méthode permettant la suppression d'une 
 	}
 }
 ```
+
+gang of four design pattern
