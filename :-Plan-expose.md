@@ -1,4 +1,3 @@
-### Plan de notre exposé
 ```XML
 <cours nom="SQL, JDBC et JPA" 
        duree="47 heures"
