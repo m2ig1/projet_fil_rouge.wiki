@@ -35,5 +35,3 @@
 ----- **Pratique**:
 * En cours ...
 
-## Images
-[Images](./%3A-images) 
